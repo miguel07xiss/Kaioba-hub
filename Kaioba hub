@@ -1,0 +1,593 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local G00byGUIREMAKE = Instance.new("ScreenGui")
+local ScrollingFrame = Instance.new("ScrollingFrame")
+local TextButton = Instance.new("TextButton")
+local TextButton_2 = Instance.new("TextButton")
+local TextButton_3 = Instance.new("TextButton")
+local TextButton_4 = Instance.new("TextButton")
+local TextButton_5 = Instance.new("TextButton")
+local TextButton_6 = Instance.new("TextButton")
+local TextButton_7 = Instance.new("TextButton")
+local TextButton_8 = Instance.new("TextButton")
+local TextButton_9 = Instance.new("TextButton")
+local TextButton_10 = Instance.new("TextButton")
+local TextButton_11 = Instance.new("TextButton")
+local TextButton_12 = Instance.new("TextButton")
+local TextButton_13 = Instance.new("TextButton")
+local TextButton_14 = Instance.new("TextButton")
+local TextButton_15 = Instance.new("TextButton")
+local TextButton_16 = Instance.new("TextButton")
+local TextLabel = Instance.new("TextLabel")
+
+--Properties:
+
+G00byGUIREMAKE.Name = "G00byGUI [ REMAKE ]"
+G00byGUIREMAKE.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+G00byGUIREMAKE.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+ScrollingFrame.Parent = G00byGUIREMAKE
+ScrollingFrame.Active = true
+ScrollingFrame.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+ScrollingFrame.BorderColor3 = Color3.fromRGB(255, 255, 0)
+ScrollingFrame.Position = UDim2.new(0.634645581, 0, 0.335766435, 0)
+ScrollingFrame.Size = UDim2.new(0, 392, 0, 255)
+ScrollingFrame.ScrollBarThickness = 21
+
+TextButton.Name = ""
+TextButton.Parent = ScrollingFrame
+TextButton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.BorderColor3 = Color3.fromRGB(255, 255, 0)
+TextButton.Size = UDim2.new(0, 126, 0, 55)
+TextButton.Font = Enum.Font.SourceSans
+TextButton.Text = "Skybox"
+TextButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton.TextSize = 14.000
+
+TextButton_2.Parent = ScrollingFrame
+TextButton_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_2.BorderColor3 = Color3.fromRGB(255, 255, 0)
+TextButton_2.Position = UDim2.new(0.321428567, 0, 0, 0)
+TextButton_2.Size = UDim2.new(0, 132, 0, 55)
+TextButton_2.Font = Enum.Font.SourceSans
+TextButton_2.Text = "Decal Spam"
+TextButton_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_2.TextSize = 14.000
+TextButton_2.TextStrokeColor3 = Color3.fromRGB(255, 255, 0)
+
+TextButton_3.Parent = ScrollingFrame
+TextButton_3.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_3.BorderColor3 = Color3.fromRGB(255, 255, 0)
+TextButton_3.Position = UDim2.new(0.658163249, 0, 0, 0)
+TextButton_3.Size = UDim2.new(0, 122, 0, 55)
+TextButton_3.Font = Enum.Font.SourceSans
+TextButton_3.Text = "Night"
+TextButton_3.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_3.TextSize = 14.000
+
+TextButton_4.Parent = ScrollingFrame
+TextButton_4.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_4.BorderColor3 = Color3.fromRGB(255, 255, 0)
+TextButton_4.Position = UDim2.new(0, 0, 0.0334549882, 0)
+TextButton_4.Size = UDim2.new(0, 126, 0, 55)
+TextButton_4.Font = Enum.Font.SourceSans
+TextButton_4.Text = "Message"
+TextButton_4.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_4.TextSize = 14.000
+
+TextButton_5.Parent = ScrollingFrame
+TextButton_5.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_5.BorderColor3 = Color3.fromRGB(255, 255, 0)
+TextButton_5.Position = UDim2.new(0.321428567, 0, 0.0334549882, 0)
+TextButton_5.Size = UDim2.new(0, 132, 0, 55)
+TextButton_5.Font = Enum.Font.SourceSans
+TextButton_5.Text = "Hint"
+TextButton_5.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_5.TextSize = 14.000
+
+TextButton_6.Parent = ScrollingFrame
+TextButton_6.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_6.BorderColor3 = Color3.fromRGB(255, 255, 0)
+TextButton_6.Position = UDim2.new(0.658163249, 0, 0.0334549882, 0)
+TextButton_6.Size = UDim2.new(0, 122, 0, 55)
+TextButton_6.Font = Enum.Font.SourceSans
+TextButton_6.Text = "Clear Workspace"
+TextButton_6.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_6.TextSize = 14.000
+
+TextButton_7.Parent = ScrollingFrame
+TextButton_7.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_7.BorderColor3 = Color3.fromRGB(255, 255, 0)
+TextButton_7.Position = UDim2.new(0, 0, 0.0669099763, 0)
+TextButton_7.Size = UDim2.new(0, 126, 0, 55)
+TextButton_7.Font = Enum.Font.SourceSans
+TextButton_7.Text = "Day"
+TextButton_7.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_7.TextSize = 14.000
+
+TextButton_8.Parent = ScrollingFrame
+TextButton_8.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_8.BorderColor3 = Color3.fromRGB(255, 255, 0)
+TextButton_8.Position = UDim2.new(0.321428567, 0, 0.0669099763, 0)
+TextButton_8.Size = UDim2.new(0, 132, 0, 55)
+TextButton_8.Font = Enum.Font.SourceSans
+TextButton_8.Text = "999"
+TextButton_8.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_8.TextSize = 14.000
+
+TextButton_9.Parent = ScrollingFrame
+TextButton_9.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_9.BorderColor3 = Color3.fromRGB(255, 255, 0)
+TextButton_9.Position = UDim2.new(0.658163249, 0, 0.0669099763, 0)
+TextButton_9.Size = UDim2.new(0, 122, 0, 55)
+TextButton_9.Font = Enum.Font.SourceSans
+TextButton_9.Text = "Unanchor All"
+TextButton_9.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_9.TextSize = 14.000
+
+TextButton_10.Parent = ScrollingFrame
+TextButton_10.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_10.BorderColor3 = Color3.fromRGB(255, 255, 0)
+TextButton_10.Position = UDim2.new(0, 0, 0.100364961, 0)
+TextButton_10.Size = UDim2.new(0, 126, 0, 55)
+TextButton_10.Font = Enum.Font.SourceSans
+TextButton_10.Text = "Music"
+TextButton_10.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_10.TextSize = 14.000
+
+TextButton_11.Parent = ScrollingFrame
+TextButton_11.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_11.BorderColor3 = Color3.fromRGB(255, 255, 0)
+TextButton_11.Position = UDim2.new(0.321428567, 0, 0.100364961, 0)
+TextButton_11.Size = UDim2.new(0, 132, 0, 55)
+TextButton_11.Font = Enum.Font.SourceSans
+TextButton_11.Text = "Kill All"
+TextButton_11.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_11.TextSize = 14.000
+
+TextButton_12.Parent = ScrollingFrame
+TextButton_12.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_12.BorderColor3 = Color3.fromRGB(255, 255, 0)
+TextButton_12.Position = UDim2.new(0, 0, 0.133819953, 0)
+TextButton_12.Size = UDim2.new(0, 126, 0, 55)
+TextButton_12.Font = Enum.Font.SourceSans
+TextButton_12.Text = "Particles"
+TextButton_12.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_12.TextSize = 14.000
+
+TextButton_13.Parent = ScrollingFrame
+TextButton_13.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_13.BorderColor3 = Color3.fromRGB(255, 255, 0)
+TextButton_13.Position = UDim2.new(0.658163249, 0, 0.133819953, 0)
+TextButton_13.Size = UDim2.new(0, 122, 0, 55)
+TextButton_13.Font = Enum.Font.SourceSans
+TextButton_13.Text = "Raining Toads"
+TextButton_13.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_13.TextSize = 14.000
+
+TextButton_14.Parent = ScrollingFrame
+TextButton_14.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_14.BorderColor3 = Color3.fromRGB(255, 255, 0)
+TextButton_14.Position = UDim2.new(0.321428567, 0, 0.133819953, 0)
+TextButton_14.Size = UDim2.new(0, 132, 0, 55)
+TextButton_14.Font = Enum.Font.SourceSans
+TextButton_14.Text = "DiscoBlocks"
+TextButton_14.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_14.TextSize = 14.000
+
+TextButton_15.Parent = ScrollingFrame
+TextButton_15.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_15.BorderColor3 = Color3.fromRGB(255, 255, 0)
+TextButton_15.Position = UDim2.new(0.658163249, 0, 0.100364961, 0)
+TextButton_15.Size = UDim2.new(0, 122, 0, 55)
+TextButton_15.Font = Enum.Font.SourceSans
+TextButton_15.Text = "Disco"
+TextButton_15.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_15.TextSize = 14.000
+
+TextButton_16.Parent = ScrollingFrame
+TextButton_16.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_16.BorderColor3 = Color3.fromRGB(255, 255, 0)
+TextButton_16.Position = UDim2.new(0, 0, 0.167883217, 0)
+TextButton_16.Size = UDim2.new(0, 126, 0, 55)
+TextButton_16.Font = Enum.Font.SourceSans
+TextButton_16.Text = "BillBoardGui"
+TextButton_16.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_16.TextSize = 14.000
+
+TextLabel.Parent = G00byGUIREMAKE
+TextLabel.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.BorderColor3 = Color3.fromRGB(255, 255, 0)
+TextLabel.Position = UDim2.new(0.634645641, 0, 0.290034711, 0)
+TextLabel.Size = UDim2.new(0, 392, 0, 45)
+TextLabel.Font = Enum.Font.SourceSansItalic
+TextLabel.Text = "G00byGUI [ PRIVATE ] AUREUS .V.1"
+TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.TextSize = 20.000
+TextLabel.TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+
+-- Scripts:
+
+local function VPPG_fake_script() -- TextButton.Script 
+	local script = Instance.new('Script', TextButton)
+
+	local assetIds = {
+		"rbxassetid://87026052044212",
+	}
+	
+	local isCycling = false
+	
+	script.Parent.MouseButton1Click:Connect(function()
+		if isCycling then
+			return
+		end
+		isCycling = true
+	
+		local Lighting = game.Lighting
+		local sky = nil
+		for _, obj in Lighting:GetChildren() do
+			if obj:IsA("Sky") then
+				sky = obj
+				break
+			end
+		end
+		if not sky then
+			sky = Instance.new("Sky")
+			sky.Parent = Lighting
+		end
+		Lighting.TimeOfDay = "12:00:00"
+	
+		spawn(function()
+			while wait() do
+				for i = 1, #assetIds do
+					local assetId = assetIds[i]
+					sky.SkyboxUp = assetId
+					sky.SkyboxDn = assetId
+					sky.SkyboxLf = assetId
+					sky.SkyboxRt = assetId
+					sky.SkyboxFt = assetId
+					sky.SkyboxBk = assetId
+					sky.SkyboxOrientation += Vector3.new(0.001, 10, 9)
+					task.wait(0.1)
+				end
+			end
+		end)
+	end)
+	
+	
+end
+coroutine.wrap(VPPG_fake_script)()
+local function NSRYQ_fake_script() -- TextButton_2.Script 
+	local script = Instance.new('Script', TextButton_2)
+
+	local button = script.Parent
+	local decalAssetId = "rbxassetid://138870506456758"
+	
+	local function applyDecalToTerrain(terrain)
+		local material = Enum.Material.Custom
+		local color = Color3.new(1, 1, 1)
+		local id = tonumber(decalAssetId:match("%d+"))
+	
+		terrain:SetMaterial(material)
+		terrain:SetMaterialTexture(material, id)
+		terrain:SetMaterialColor(material, color)
+	end
+	
+	local function addDecalToPart(part)
+		if part:IsA("BasePart") or part:IsA("MeshPart") then
+			local faces = {"Front", "Back", "Top", "Bottom", "Left", "Right"}
+			for _, face in ipairs(faces) do
+				local decal = Instance.new("Decal")
+				decal.Texture = decalAssetId
+				decal.Face = Enum.NormalId[face]
+				decal.Parent = part
+			end
+		elseif part:IsA("Terrain") then
+			applyDecalToTerrain(part)
+		end
+	end
+	
+	local function addDecalToWorkspace()
+		for _, obj in pairs(workspace:GetDescendants()) do
+			addDecalToPart(obj)
+		end
+	end
+	
+	button.MouseButton1Click:Connect(addDecalToWorkspace)
+end
+coroutine.wrap(NSRYQ_fake_script)()
+local function TDBER_fake_script() -- TextButton_3.Script 
+	local script = Instance.new('Script', TextButton_3)
+
+	local Lighting = game:GetService("Lighting")
+	
+	local NightButton = script.Parent
+	
+	local function setNightTime()
+		Lighting.ClockTime = 180
+	end
+	
+	NightButton.MouseButton1Click:Connect(function()
+		setNightTime()
+	end)
+end
+coroutine.wrap(TDBER_fake_script)()
+local function FMMBEX_fake_script() -- TextButton_4.Script 
+	local script = Instance.new('Script', TextButton_4)
+
+	local MessageButton = script.Parent
+	
+	MessageButton.MouseButton1Click:Connect(function()
+		local message = Instance.new("Message")
+		message.Text = "G00byD1nyL4nd Was Here (YT: G00byD1nyL4nd)"
+		message.Parent = game.Workspace
+	
+		wait(10)
+		message:Destroy()
+	end)
+	
+end
+coroutine.wrap(FMMBEX_fake_script)()
+local function FZRL_fake_script() -- TextButton_5.Script 
+	local script = Instance.new('Script', TextButton_5)
+
+	local button = script.Parent
+	button.MouseButton1Click:Connect(function()
+		local hint = Instance.new("Hint")
+		hint.Parent = game.Workspace
+		hint.Text = "g00byd1nyl4nd was here(YT:G00byD1nyL4nd)."
+	end)
+end
+coroutine.wrap(FZRL_fake_script)()
+local function QWIDXXX_fake_script() -- TextButton_6.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_6)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		for _, obj in pairs(game:GetDescendants()) do
+			if obj:IsA("Player") then continue end
+			if obj:IsDescendantOf(game.Players) then continue end
+			if obj:IsDescendantOf(game.Lighting) then continue end
+			if obj:IsDescendantOf(game.ReplicatedStorage) then continue end
+			if obj:IsDescendantOf(game.StarterGui) then continue end
+			if obj:IsDescendantOf(game.StarterPlayer) then continue end
+			if obj:IsDescendantOf(game.ServerScriptService) then continue end
+			pcall(function()
+				obj:Destroy()
+			end)
+		end
+	end)
+end
+coroutine.wrap(QWIDXXX_fake_script)()
+local function GCZRBVP_fake_script() -- TextButton_7.Script 
+	local script = Instance.new('Script', TextButton_7)
+
+	local Lighting = game:GetService("Lighting")
+	
+	local NightButton = script.Parent
+	
+	local function setNightTime()
+		Lighting.ClockTime = 180
+	end
+	
+	NightButton.MouseButton1Click:Connect(function()
+		setNightTime()
+	end)
+end
+coroutine.wrap(GCZRBVP_fake_script)()
+local function TMBKNJJ_fake_script() -- TextButton_8.Script 
+	local script = Instance.new('Script', TextButton_8)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		for i, v in next, workspace:children() do
+			if v:IsA('BasePart') then
+				me = v
+				bbg = Instance.new('BillboardGui', me)
+				bbg.Name = 'stuf'
+				bbg.Adornee = me
+				bbg.Size = UDim2.new(2.5, 0, 2.5, 0)
+				-- bbg.StudsOffset = Vector3.new(0, 2, 0)
+				tlb = Instance.new('TextLabel')
+				tlb.Text = 'G00byD1nyL4nd Joins Today!'
+				tlb.Font = 'SourceSansBold'
+				tlb.FontSize = 'Size48'
+				tlb.TextColor3 = Color3.new(1, 1, 0) -- Yellow text
+				tlb.Size = UDim2.new(1.25, 0, 1.25, 0)
+				tlb.Position = UDim2.new(-0.125, -22, -1.1, 0)
+				tlb.BackgroundTransparency = 1
+				tlb.Parent = bbg
+			end
+		end
+		function xds(dd)
+			for i, v in next, dd:children() do
+				if v:IsA('BasePart') then
+					v.BrickColor = BrickColor.new('Really black')
+					v.TopSurface = 'Smooth'
+					v.BottomSurface = 'Smooth'
+					s = Instance.new('SelectionBox', v)
+					s.Adornee = v
+					s.Color3 = Color3.new(1, 1, 0) -- Yellow outline
+					a = Instance.new('PointLight', v)
+					a.Color = Color3.new(1, 1, 0)
+					a.Range = 15
+					a.Brightness = 5
+					f = Instance.new('Fire', v)
+					f.Size = 19
+					f.Heat = 22
+				end
+				local dec = 'http://www.roblox.com/asset/?id=19399245'
+				local fac = {'Front', 'Back', 'Left', 'Right', 'Top', 'Bottom'}
+				-- Uncomment and complete if you want decals
+				-- for _, face in pairs(fac) do
+				--     local ddec = Instance.new("Decal", v)
+				--     ddec.Face = face
+				--     ddec.Texture = dec
+				-- end
+				if #(v:GetChildren()) > 0 then
+					xds(v)
+				end
+			end
+		end
+		xds(game.Workspace)
+	end) 
+end
+coroutine.wrap(TMBKNJJ_fake_script)()
+local function UGUSSQZ_fake_script() -- TextButton_9.Script 
+	local script = Instance.new('Script', TextButton_9)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		for i, v in pairs(game.Workspace:GetDescendants()) do
+			if v:IsA("BasePart") then
+				v.Anchored = false
+			end
+		end
+	end)
+end
+coroutine.wrap(UGUSSQZ_fake_script)()
+local function XQSK_fake_script() -- TextButton_10.Script 
+	local script = Instance.new('Script', TextButton_10)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local sound = Instance.new("Sound")
+		sound.SoundId = "rbxassetid://87694750844457"
+		sound.Volume = 2
+		sound.Looped = true
+		sound.PlaybackSpeed = 0.3
+		sound.RollOffMode = Enum.RollOffMode.InverseTapered
+		sound.EmitterSize = 1000
+		sound.Parent = workspace
+		sound.Loaded:Wait()
+		sound:Play()
+	end)
+end
+coroutine.wrap(XQSK_fake_script)()
+local function IQNSC_fake_script() -- TextButton_11.Script 
+	local script = Instance.new('Script', TextButton_11)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		for i, v in pairs(game.Players:GetPlayers()) do
+			if v then
+				if v ~= script.Parent.Parent.Parent.Parent.Parent.Parent.Parent then
+					local char = v.Character or v.CharacterAdded:Wait()
+					if char then
+						char:WaitForChild("Humanoid").Health = 0
+					end
+				end
+			end
+		end
+	end)
+end
+coroutine.wrap(IQNSC_fake_script)()
+local function NPOGQH_fake_script() -- TextButton_12.Script 
+	local script = Instance.new('Script', TextButton_12)
+
+	script.Parent.MouseButton1Down:Connect(function()
+		for _, obj in pairs(workspace:GetDescendants()) do
+			if obj:IsA("BasePart") then
+				local particle = Instance.new("ParticleEmitter")
+				particle.Texture = "rbxassetid://93061677954892" -- Replace with your actual texture ID
+	
+				-- MASSIVE particle size
+				particle.Size = NumberSequence.new({
+					NumberSequenceKeypoint.new(0, 10),  -- Start size
+					NumberSequenceKeypoint.new(1, 15)   -- End size
+				})
+	
+				-- Intense particle burst
+				particle.Rate = 500
+				particle.Lifetime = NumberRange.new(3, 6)
+				particle.Speed = NumberRange.new(50, 100) -- Extremely fast
+				particle.SpreadAngle = Vector2.new(360, 360)
+				particle.VelocitySpread = 360 -- Total chaos/random direction
+				particle.Acceleration = Vector3.new(0, 100, 0) -- Strong upward force
+	
+				-- Optional appearance settings
+				particle.Transparency = NumberSequence.new({
+					NumberSequenceKeypoint.new(0, 0),   -- Fully visible
+					NumberSequenceKeypoint.new(1, 1)    -- Fade out
+				})
+				particle.Rotation = NumberRange.new(0, 360)
+				particle.RotSpeed = NumberRange.new(-180, 180)
+	
+				particle.Parent = obj
+			end
+		end
+	end)
+	
+end
+coroutine.wrap(NPOGQH_fake_script)()
+local function BABG_fake_script() -- TextButton_13.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_13)
+
+	-- Place this LocalScript inside the TextButton or a parent GUI object
+	local button = script.Parent -- Adjust this to reference your TextButton (e.g., game.StarterGui.ScreenGui.TextButton)
+	
+	-- Define the main function to run your existing code
+	local function onButtonClick()
+		math.randomseed(tick() % 1 * 1e6)
+	
+		-- Sky coroutine
+		local sky = coroutine.create(function()
+			while wait(0.3) do
+				local s = Instance.new("Sky", game.Lighting)
+				s.SkyboxBk, s.SkyboxDn, s.SkyboxFt, s.SkyboxLf, s.SkyboxRt, s.SkyboxUp = 
+					"rbxassetid://201208408", "rbxassetid://201208408", "rbxassetid://201208408", 
+				"rbxassetid://201208408", "rbxassetid://201208408", "rbxassetid://201208408"
+				s.CelestialBodiesShown = false
+			end
+		end)
+	
+		-- Delete models coroutine
+		local del = coroutine.create(function()
+			while wait(0.3) do
+				for _, v in pairs(workspace:GetChildren()) do
+					if v:IsA("Model") then
+						v:Destroy()
+					end
+				end
+			end
+		end)
+	
+		-- Sound coroutine
+		local noises = {'rbxassetid://230287740', 'rbxassetid://271787597', 'rbxassetid://153752123', 'rbxassetid://271787503'}
+		local soundCoroutine = coroutine.create(function()
+			local a = Instance.new("Sound", workspace)
+			a.SoundId = "rbxassetid://141509625"
+			a.Name = "RAINING MEN"
+			a.Volume = 10 -- Reduced volume to a reasonable level (58359 is excessive and may cause issues)
+			a.Looped = true
+			a:Play()
+			while wait(0.2) do
+				local rainin = workspace:FindFirstChild("RAINING MEN")
+				if not rainin then
+					a = Instance.new("Sound", workspace)
+					a.SoundId = "rbxassetid://9007859985"
+					a.Name = "RAINING MEN"
+					a.Volume = 10
+					a.Looped = true
+					a:Play()
+				end
+			end
+		end)
+	
+		-- Message coroutine
+		local msg = coroutine.create(function()
+			while wait(0.4) do
+				local message = Instance.new("Message", workspace)
+				message.Text = "G00byd1nyl4nd & 004x4 Was Here YT(-G00byD1nyL4nd # 004x4-)"
+				wait(0.4)
+				message:Destroy()
+			end
+		end)
+	
+		-- Rain coroutine
+		local rain = coroutine.create(function()
+			while wait(0.1) do -- Adjusted wait time for smoother effect
+				local part = Instance.new("Part", workspace)
+				part.Name = "Meshes/toad (3)"
+				local mesh = Instance.new("SpecialMesh", part)
+				local sound = Instance.new("Sound", part) -- Attach sound to part for better cleanup
+	
+				pa
